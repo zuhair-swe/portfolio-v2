@@ -68,9 +68,9 @@ in the dashboard.
 To enable it, set in the backend `.env`:
 
 ```bash
-EMAIL_USER=zuhairswe@gmail.com   # Gmail address the reply is sent from
+EMAIL_USER=youremail@gmail.com   # Gmail address the reply is sent from
 EMAIL_PASS=xxxx xxxx xxxx xxxx   # Gmail app password (see below)
-EMAIL_FROM=zuhairswe@gmail.com   # optional, defaults to EMAIL_USER
+EMAIL_FROM=youremail@gmail.com   # optional, defaults to EMAIL_USER
 ```
 
 Get the app password at Google Account → Security → turn ON 2-Step
