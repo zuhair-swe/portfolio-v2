@@ -1,0 +1,19 @@
+const mongoose = require('mongoose')
+
+async function connectDB() {
+  const uri = process.env.MONGO_URI
+  if (!uri) {
+    console.warn('[db] MONGO_URI not set — running without a database (API serves static fallback data).')
+    return false
+  }
+  try {
+    await mongoose.connect(uri)
+    console.log('[db] MongoDB connected')
+    return true
+  } catch (err) {
+    console.error('[db] MongoDB connection failed:', err.message)
+    return false
+  }
+}
+
+module.exports = connectDB

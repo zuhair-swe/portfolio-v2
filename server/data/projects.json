@@ -1,0 +1,29 @@
+[
+  {
+    "title": "Learning Management System",
+    "description": "A full-stack LMS with role-based authentication for Admin, Teacher and Student users. Admins manage users and courses, teachers run classes, students track their learning — all behind JWT-protected routes and RESTful APIs.",
+    "tech": ["React.js", "Node.js", "Express.js", "MongoDB", "Ant Design", "JWT", "Axios"],
+    "github": "https://github.com/zuhair-swe/mern-lms-platform",
+    "live": null,
+    "featured": true,
+    "highlights": ["Role-based auth (3 roles)", "JWT + protected routes", "RESTful APIs"]
+  },
+  {
+    "title": "Interview Preparation App",
+    "description": "A MERN app that helps developers prepare for technical interviews — browse questions by topic, practise with quizzes, and track progress. Built with a clean question bank and a quiz engine on the back end.",
+    "tech": ["React.js", "Node.js", "Express.js", "MongoDB", "JWT"],
+    "github": "https://github.com/zuhair-swe/intrview-preparation-app",
+    "live": null,
+    "featured": true,
+    "highlights": ["Question bank + quizzes", "Topic filters & search", "Progress tracking"]
+  },
+  {
+    "title": "Campus Life Enhancement Platform",
+    "description": "Final-year project: a campus platform for students and staff, built with PHP/Laravel and MySQL. Covered academics, campus services and student life in one place.",
+    "tech": ["PHP", "Laravel", "MySQL", "XAMPP"],
+    "github": "https://github.com/zuhair-swe/campus-life-enhancement-platform",
+    "live": null,
+    "featured": false,
+    "highlights": ["Final Year Project", "Academic + campus modules"]
+  }
+]
