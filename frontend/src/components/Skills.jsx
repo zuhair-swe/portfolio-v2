@@ -43,7 +43,6 @@ export default function Skills() {
                 <div className="skill-row" key={s.name}>
                   <div className="meta">
                     <span>{s.name}</span>
-                    <span className="pct">{s.level}%</span>
                   </div>
                   <div className="bar">
                     <div className="fill" style={{ '--w': `${s.level}%` }} />
@@ -54,7 +53,7 @@ export default function Skills() {
           ))}
         </div>
         <div className="learning reveal">
-          <div className="label">// currently learning</div>
+          <div className="label">// Exploring and Learning</div>
           <div className="chips">
             {learningNow.map((s) => (
               <span className="chip" key={s}>

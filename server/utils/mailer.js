@@ -1,17 +1,3 @@
-// Auto-reply mailer — sends a polite confirmation email TO THE VISITOR
-// after they submit the contact form. Uses Gmail SMTP via nodemailer.
-//
-// Setup (optional — the contact form works without it):
-//   EMAIL_USER  = your Gmail address (e.g. zuhairswe@gmail.com)
-//   EMAIL_PASS  = a Gmail *app password*, NOT your normal Gmail password
-//                 (Google Account → Security → 2-Step Verification →
-//                  App passwords → create one for "Mail").
-//   EMAIL_FROM  = the sender name/address shown to the visitor
-//                 (defaults to EMAIL_USER).
-// If EMAIL_USER / EMAIL_PASS are not set, sendAutoReply() logs a warning
-// and resolves without sending — the message is still saved in MongoDB
-// and still visible in the admin dashboard, so the form never fails
-// because email is not configured.
 const nodemailer = require('nodemailer')
 
 let transporter = null

@@ -3,9 +3,7 @@
 A professional personal portfolio for **Zuhair Hussain, MERN Stack Developer** — React
 frontend + Express/Node.js backend + MongoDB.
 
-Design notes: inspired by the best developer portfolios (Brittany Chiang's calm
-dark-navy + teal minimalism, numbered sections and mono labels; the 2026 editorial
-"one accent only" trend; project rows with real links and tech tags). Dark navy
+Design notes: inspired by the best developer portfolios. Dark navy
 `#0a192f` base, teal `#64ffda` accent, Inter + JetBrains Mono typography, generous
 spacing, scroll-reveal animations, responsive on mobile.
 
