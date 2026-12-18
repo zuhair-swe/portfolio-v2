@@ -184,19 +184,23 @@ export const projects = [
 ]
 
 export const experience = [
-  {
-    role: 'MERN Stack Trainee',
-    company: 'Seebiz Pvt Ltd',
-    program: 'Qalam Training Program',
-    period: 'Sep 2025 — Feb 2026',
-    location: 'Lahore, Pakistan',
-    bullets: [
-      'Built full-stack features with React, Node.js, Express.js and MongoDB across two production-style projects.',
-      'Implemented JWT-based, role-based authentication for Admin, Teacher and Student users.',
-      'Designed RESTful APIs and integrated them into React front ends with Axios.',
-      'Worked in Git/GitHub with Postman for API testing and debugging.',
-    ],
-  },
+
+{
+  role: 'MERN Stack Trainee',
+  company: 'Seebiz Pvt Ltd',
+  program: 'Qalam Training Program',
+  period: 'Sep 2025 — Feb 2026',
+  location: 'Lahore, Pakistan',
+  bullets: [
+    'Completed a six-month hands-on MERN Stack training program focused on full-stack web application development.',
+    'Developed a Learning Management System with role-based authentication and authorization for Admin, Teacher, and Student users.',
+    'Implemented backend functionality using Node.js, Express.js, and MongoDB, including RESTful APIs, JWT authentication, and protected middleware.',
+    'Integrated React.js frontends with backend APIs using Axios and implemented features such as student management, search, pagination, and data validation.',
+    'Worked with Nodemailer for automated email delivery, Multer for profile image uploads, and Postman for API testing and debugging.',
+    'Used Git and GitHub for source control and project management throughout the training.'
+  ],
+},
+
 ]
 
 export const education = [

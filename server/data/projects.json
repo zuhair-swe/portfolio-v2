@@ -1,29 +1,106 @@
 [
   {
     "title": "Learning Management System",
-    "description": "A full-stack LMS with role-based authentication for Admin, Teacher and Student users. Admins manage users and courses, teachers run classes, students track their learning — all behind JWT-protected routes and RESTful APIs.",
-    "tech": ["React.js", "Node.js", "Express.js", "MongoDB", "Ant Design", "JWT", "Axios"],
-    "github": "https://github.com/zuhair-swe/mern-lms-platform",
-    "live": null,
     "featured": true,
-    "highlights": ["Role-based auth (3 roles)", "JWT + protected routes", "RESTful APIs"]
+    "description": "A full-stack Learning Management System built with the MERN stack, featuring role-based authentication and authorization for Admin, Teacher, and Student users. Administrators manage platform users, while teachers can register students, manage their records, and provide account credentials through automated emails. The application includes JWT-based authentication, protected backend routes, profile image uploads, and student management with search, pagination, and data validation.",
+    "tech": [
+      "React.js",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "JWT",
+      "Axios",
+      "Nodemailer",
+      "Multer",
+      "CronJob"
+    ],
+    "github": "https://github.com/zuhair-swe/mern-lms-platform",
+    "live": "https://mern-lms-platform-one.vercel.app",
+    "highlights": [
+      "Role-based Authentication & Authorization",
+      "JWT Middleware & Protected Routes",
+      "Student Management with Search & Pagination",
+      "Automated Email Credential Delivery",
+      "Profile Image Uploads with Multer",
+      "Backend Validation & Scheduled Tasks"
+    ]
   },
   {
-    "title": "Interview Preparation App",
-    "description": "A MERN app that helps developers prepare for technical interviews — browse questions by topic, practise with quizzes, and track progress. Built with a clean question bank and a quiz engine on the back end.",
-    "tech": ["React.js", "Node.js", "Express.js", "MongoDB", "JWT"],
-    "github": "https://github.com/zuhair-swe/intrview-preparation-app",
-    "live": null,
+    "title": "PrepForge – Interview Preparation Platform",
     "featured": true,
-    "highlights": ["Question bank + quizzes", "Topic filters & search", "Progress tracking"]
+    "description": "A full-stack MERN interview preparation platform designed to help students and developers strengthen their technical interview skills. It features a searchable question bank with 300 JavaScript and React questions, topic-based practice, and timed mock quizzes with performance scoring. Users can track their learning progress through a personalized dashboard featuring quiz history, category-wise statistics, weak areas, and saved questions. The platform also includes an admin panel for managing questions and users, with secure JWT authentication and role-based authorization.",
+    "tech": [
+      "React.js",
+      "React Router",
+      "Vite",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "Mongoose",
+      "JWT",
+      "Bcrypt.js",
+      "Axios",
+      "CSS3"
+    ],
+    "github": "https://github.com/zuhair-swe/interview-preparation-app",
+    "live": "https://interview-preparation-app-smoky.vercel.app",
+    "highlights": [
+      "300+ JavaScript & React Interview Questions",
+      "Timed Mock Quizzes & Performance Scoring",
+      "Search, Category & Difficulty Filters",
+      "Personalized Dashboard & Progress Tracking",
+      "Question Favourites & Study History",
+      "Admin Panel with Role-Based Authorization",
+      "JWT Authentication & Password Hashing"
+    ]
   },
   {
     "title": "Campus Life Enhancement Platform",
-    "description": "Final-year project: a campus platform for students and staff, built with PHP/Laravel and MySQL. Covered academics, campus services and student life in one place.",
-    "tech": ["PHP", "Laravel", "MySQL", "XAMPP"],
+    "featured": false,
+    "description": "A university campus platform developed as a Final Year Project, bringing academic reviews, student council elections, event proposals, facility feedback, and discussion forums together in one place. Built with Laravel, PHP, MySQL, and JavaScript to improve student engagement and campus communication.",
+    "tech": [
+      "PHP",
+      "Laravel",
+      "MySQL",
+      "JavaScript",
+      "HTML5",
+      "CSS3",
+      "Bootstrap",
+      "XAMPP"
+    ],
     "github": "https://github.com/zuhair-swe/campus-life-enhancement-platform",
     "live": null,
+    "highlights": [
+      "Final Year Project",
+      "Course and Teacher Review System",
+      "Student Council Elections & Voting",
+      "Event Proposal & Approval Workflow",
+      "Campus Fac ilities Feedback",
+      "Admin Feedback & Management"
+    ]
+  },
+  {
+    "title": "Portfolio Maker",
     "featured": false,
-    "highlights": ["Final Year Project", "Academic + campus modules"]
+    "description": "A React-based portfolio builder that allows users to create and customize personal websites through a multi-step form with live previews. Features include profile and banner uploads, five color themes, dynamic social links, project management, browser-based data storage, and standalone HTML export without requiring a backend.",
+    "tech": [
+      "React.js",
+      "Vite",
+      "JavaScript",
+      "HTML5",
+      "CSS3",
+      "LocalStorage"
+    ],
+    "github": "https://github.com/zuhair-swe/portfolio-maker",
+    "live": "https://portfolio-maker-liart.vercel.app",
+    "highlights": [
+      "Multi-Step Dynamic Form Builder",
+      "Real-Time Portfolio Preview",
+      "Five Customizable Themes",
+      "Profile & Banner Image Uploads",
+      "Dynamic Skills & Social Links",
+      "LocalStorage Data Persistence",
+      "Standalone HTML Portfolio Export"
+    ]
   }
 ]
