@@ -308,6 +308,7 @@ footer a:hover { color: var(--accent); }
   .nav-links li { width: 100%; padding: 10px 0; border-bottom: 1px solid var(--bg-lightest); }
   .nav-links li:last-child { border-bottom: none; }
   .contact-form .row { grid-template-columns: 1fr; }
+  .project-other { grid-template-columns: 1fr; }
   .hero { padding-top: calc(var(--nav-h) + 1rem); }
 }
 
